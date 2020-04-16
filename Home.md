@@ -8,7 +8,7 @@ Ce répertoire a été mis en place par Alexander Delaporte, ingénieur d'étude
 
 Vous y trouverez des scripts et ressources créés pour vous, en général dans l'une ou l'autre de ces situations :
 * Un membre du labo a fait appel à moi pour traiter des données et/ou constituer une ressource.
-* J'ai traité de ma propre initiative des données librement disponibles, qui pourraient potentiellement être pertinente dans le cadre des recherches menées au CRLAO.
+* J'ai traité de ma propre initiative des données librement disponibles, qui pourraient potentiellement être pertinentes dans le cadre des recherches menées au CRLAO.
 
 Vous pouvez les consulter et les télécharger à votre convenance, même si vous n'avez pas de compte Github. D'ailleurs, les contenus disponibles ici ne sont pas réservés aux membres du labo, vous pouvez les communiquer à toute personne qui pourrait en avoir besoin.
 
