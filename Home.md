@@ -4,7 +4,20 @@ Membres du CRLAO, bienvenue !
 
 ## Qu'est-ce que c'est que ce truc ?
 
-Vous trouverez dans ce répertoire des scripts et ressources créés pour vous, en général dans l'une ou l'autre de ces situations :
+Ce répertoire a été mis en place par Alexander Delaporte, ingénieur d'études en informatique.
+
+Vous y trouverez des scripts et ressources créés pour vous, en général dans l'une ou l'autre de ces situations :
 * Un membre du labo a fait appel à moi pour traiter des données et/ou constituer une ressource.
 * J'ai traité de ma propre initiative des données librement disponibles, qui pourraient potentiellement être pertinente dans le cadre des recherches menées au CRLAO.
 
+Vous pouvez les consulter et les télécharger à votre convenance, même si vous n'avez pas de compte Github. D'ailleurs, les contenus disponibles ici ne sont pas réservés aux membres du labo, vous pouvez les communiquer à toute personne qui pourrait en avoir besoin.
+
+## Quelles sont les ressources disponibles ?
+
+(en cours de rédaction)
+
+## J'ai un problème / Je ne trouve pas ce que je veux
+
+N'hésitez pas à me contacter ! 
+
+Vous connaissez probablement mon adresse mail, et si ce n'est pas le cas il est facile de la retrouver [sur le site du labo](crlao.ehess.fr).
