@@ -15,8 +15,8 @@ Vous pouvez les consulter et les télécharger à votre convenance, même si vou
 ## Quelles sont les ressources disponibles ?
 
 **Vocabulary lists Mainland Southeast Asian languages from Wiktionary**
-[Description de la ressource](https://github.com/alxdrdelaporte/CRLAO/wiki/Vocabulary-lists-Mainland-Southeast-Asian-languages-from-Wiktionary)
-[Accès direct à la ressource](https://github.com/alxdrdelaporte/CRLAO/tree/master/Vocabulary%20lists%20Mainland%20Southeast%20Asian%20languages%20from%20Wiktionary)
+* [Description de la ressource](https://github.com/alxdrdelaporte/CRLAO/wiki/Vocabulary-lists-Mainland-Southeast-Asian-languages-from-Wiktionary)
+* [Accès direct à la ressource](https://github.com/alxdrdelaporte/CRLAO/tree/master/Vocabulary%20lists%20Mainland%20Southeast%20Asian%20languages%20from%20Wiktionary)
 
 ## J'ai un problème / Je ne trouve pas ce que je veux
 
