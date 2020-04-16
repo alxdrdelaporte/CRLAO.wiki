@@ -1,6 +1,6 @@
 # Ressources informatiques CRLAO
 
-Membres du CRLAO, bienvenue !
+📚 Membres du CRLAO, bienvenue ! 📚
 
 ## Qu'est-ce que c'est que ce truc ?
 
