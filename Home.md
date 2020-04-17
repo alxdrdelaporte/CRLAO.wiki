@@ -21,7 +21,7 @@ Une collection de tableaux de données linguistiques de (proto-)langues d'Asie d
 
 **Pa-Hng and Hm Nai dialects from Wiktionary**
 Plusieurs déclinaisons d'un tableau de comparaison de 6 variantes pa-hng et hm nai.
-* Description de la ressource (à venir)
+* [Description de la ressource](https://github.com/alxdrdelaporte/CRLAO/wiki/Pa-Hng-and-Hm-Nai-dialects-from-Wiktionary)
 * [Accès direct à la ressource](https://github.com/alxdrdelaporte/CRLAO/tree/master/Pa-Hng%20and%20Hm%20Nai%20dialects%20from%20Wiktionary)
 
 ## J'ai un problème / Je ne trouve pas ce que je veux
