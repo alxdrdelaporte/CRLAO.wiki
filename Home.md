@@ -15,6 +15,7 @@ Vous pouvez les consulter et les télécharger à votre convenance, même si vou
 ## Quelles sont les ressources disponibles ?
 
 **Vocabulary lists Mainland Southeast Asian languages from Wiktionary**
+Une collection de tableaux de données linguistiques de (proto-)langues d'Asie du sud-est.
 * [Description de la ressource](https://github.com/alxdrdelaporte/CRLAO/wiki/Vocabulary-lists-Mainland-Southeast-Asian-languages-from-Wiktionary)
 * [Accès direct à la ressource](https://github.com/alxdrdelaporte/CRLAO/tree/master/Vocabulary%20lists%20Mainland%20Southeast%20Asian%20languages%20from%20Wiktionary)
 
